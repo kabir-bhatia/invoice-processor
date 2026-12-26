@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 800"><rect width="620" height="800" fill="#eceae4"/>
+<rect x="20" y="16" width="580" height="768" fill="#fffefb" stroke="#d9d7cf"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#22252a" font-size="12">
+  <text x="48" y="66" font-size="19" font-weight="700">Sunrise Electricals</text>
+  <text x="48" y="86" fill="#555" font-size="11">Maharashtra, India · GSTIN: 27AAECS7765L1Z1</text>
+  <text x="572" y="66" text-anchor="end" font-size="15" font-weight="700" letter-spacing="1.5">TAX INVOICE</text>
+  <line x1="48" y1="104" x2="572" y2="104" stroke="#22252a" stroke-width="1.4"/>
+  <text x="48" y="134" fill="#666" font-size="10.5">BILL TO</text>
+  <text x="48" y="152" font-weight="700">Northwind Components Pvt Ltd</text>
+  <text x="48" y="169" fill="#555" font-size="11">Plot 41, Sector 18, Gurugram, Haryana 122015</text>
+  <text x="48" y="185" fill="#555" font-size="11">GSTIN: 06AAECN4471H1ZT</text>
+  <text x="572" y="134" text-anchor="end">Invoice No: <tspan font-weight="700">SE/2611/077</tspan></text>
+  <text x="572" y="152" text-anchor="end">Dated 15/11/2026</text>
+  <text x="572" y="170" text-anchor="end">Your PO: PO-1047</text>
+  <rect x="40" y="276" width="540" height="24" fill="#eceae3"/>
+  <g font-size="10.5" font-weight="700" fill="#444">
+    <text x="48" y="292">#</text><text x="76" y="292">DESCRIPTION</text>
+    <text x="388" y="292" text-anchor="end">QTY</text><text x="470" y="292" text-anchor="end">RATE</text><text x="572" y="292" text-anchor="end">AMOUNT</text>
+  </g>
+  <text x="48" y="322">1</text><text x="76" y="322">MCB 32A double pole</text>
+<text x="388" y="322" text-anchor="end">300 pcs</text>
+<text x="470" y="322" text-anchor="end">410.00</text>
+<text x="572" y="322" text-anchor="end">1,23,000.00</text><text x="48" y="348">2</text><text x="76" y="348">Cable gland PG21</text>
+<text x="388" y="348" text-anchor="end">500 pcs</text>
+<text x="470" y="348" text-anchor="end">38.00</text>
+<text x="572" y="348" text-anchor="end">19,000.00</text>
+  <line x1="330" y1="388" x2="572" y2="388" stroke="#bbb"/>
+  <text x="470" y="404" text-anchor="end">Sub Total</text><text x="572" y="404" text-anchor="end">1,42,000.00</text>
+  <text x="470" y="426" text-anchor="end">IGST 18%</text><text x="572" y="426" text-anchor="end">25,560.00</text>
+  <line x1="330" y1="440" x2="572" y2="440" stroke="#22252a"/>
+  <text x="470" y="458" text-anchor="end" font-weight="700">Grand Total ₹</text>
+  <text x="572" y="458" text-anchor="end" font-weight="700" font-size="14">1,67,560.00</text>
+  <text x="48" y="668" fill="#666" font-size="10.5">BANK DETAILS</text>
+  <text x="48" y="686" font-size="11">A/c Name: Sunrise Electricals</text>
+  <text x="48" y="702" font-size="11">A/c No: XXXXXXXX3318</text>
+  <text x="572" y="702" text-anchor="end" font-size="11" fill="#555">Authorised signatory</text>
+  <path d="M470 678 q14 -18 26 -4 t22 -6 t26 4" fill="none" stroke="#33415c" stroke-width="1.3"/>
+  
+</g></svg>
