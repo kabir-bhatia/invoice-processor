@@ -1,0 +1,6 @@
+@import "../../../frontend/src/index.css";
+@source "../../../frontend/src";
+@source "./main.tsx";
+html, body { margin: 0; overflow: hidden; background: #223859; }
+*, *::before, *::after { animation: none !important; transition: none !important; }
+.animate-spin { transform: rotate(var(--spin, 0deg)); }
