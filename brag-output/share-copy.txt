@@ -1,0 +1,5 @@
+Right vendor. Right PO. Right amounts. Wrong bank account.
+
+I built AP Desk: it reads each vendor invoice, checks it against your POs, goods receipts and past invoices, and tells accounts payable what to do with it and why. The AI only reads, plain rules decide, and a person always approves.
+
+Live demo: https://web-production-9a768d3a.up.railway.app

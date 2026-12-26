@@ -1,0 +1,123 @@
+1
+00:00:01,500 --> 00:00:04,063
+Every business runs on invoices.
+
+2
+00:00:04,700 --> 00:00:07,598
+And somebody has to check every single one.
+
+3
+00:00:10,200 --> 00:00:11,983
+This is AP Desk.
+
+4
+00:00:14,800 --> 00:00:16,037
+Email it.
+
+5
+00:00:16,200 --> 00:00:17,933
+Drop in a PDF.
+
+6
+00:00:18,200 --> 00:00:19,953
+Or just point your phone.
+
+7
+00:00:21,200 --> 00:00:25,360
+If there's no invoice in view, it tells you, before you upload a thing.
+
+8
+00:00:27,400 --> 00:00:29,637
+And when there is? One tap.
+
+9
+00:00:34,000 --> 00:00:37,300
+Then, nine checks. Live, right in front of you.
+
+10
+00:00:38,200 --> 00:00:41,230
+The vendor. The order. The delivery. The tax.
+
+11
+00:00:41,800 --> 00:00:44,284
+And every invoice that came before it.
+
+12
+00:00:47,800 --> 00:00:51,181
+The AI has exactly one job: to read.
+
+13
+00:00:52,000 --> 00:00:55,975
+For every value, it shows you the exact words it came from.
+
+14
+00:00:57,000 --> 00:01:00,434
+And if something's missing, it says so. It doesn't guess.
+
+15
+00:01:01,800 --> 00:01:04,201
+From there, plain rules decide.
+
+16
+00:01:05,000 --> 00:01:08,049
+Same invoice, same answer. Every time.
+
+17
+00:01:10,000 --> 00:01:12,461
+A bill, sent twice. Caught.
+
+18
+00:01:13,600 --> 00:01:16,592
+A hundred billed, sixty delivered. Caught.
+
+19
+00:01:17,600 --> 00:01:21,895
+Hidden text, telling the AI to approve? Caught. And ignored.
+
+20
+00:01:25,000 --> 00:01:26,897
+Oh. And one more thing.
+
+21
+00:01:29,000 --> 00:01:30,970
+This invoice is perfect.
+
+22
+00:01:31,200 --> 00:01:32,541
+Right vendor.
+
+23
+00:01:32,600 --> 00:01:33,863
+Right order.
+
+24
+00:01:34,000 --> 00:01:35,326
+Right amount.
+
+25
+00:01:36,500 --> 00:01:39,322
+But the bank account isn't the one on file.
+
+26
+00:01:41,600 --> 00:01:43,654
+So AP Desk stops it.
+
+27
+00:01:45,000 --> 00:01:48,265
+Because one bad signal outweighs a perfect match.
+
+28
+00:01:50,300 --> 00:01:54,255
+It even drafts the message to the vendor, ready for you to send.
+
+29
+00:01:57,200 --> 00:02:00,013
+And the final call? That's always yours.
+
+30
+00:02:02,800 --> 00:02:04,198
+AP Desk.
+
+31
+00:02:04,400 --> 00:02:07,113
+Invoice in. Reasoned decision out.

@@ -1,0 +1,4 @@
+const {chromium}=require("playwright"),fs=require("fs");const[mode,a,z]=process.argv.slice(2);
+(async()=>{const b=await chromium.launch(),full=mode==="full",dir=__dirname+(full?"/frames":"/stills");if(!full)fs.rmSync(dir,{recursive:true,force:true});fs.mkdirSync(dir,{recursive:true});
+const J=full?[...Array(z-a).keys()].map(i=>+a+i):a.split(",").map(x=>Math.round(x*30));const W=full?1:3;
+await Promise.all([...Array(W)].map(async()=>{const p=await b.newPage({viewport:{width:1920,height:1080}});p.on("pageerror",e=>console.log("ERR",e.message));await p.goto("file://"+__dirname+"/film.html");await p.waitForFunction(()=>window.ready);for(let f;(f=J.shift())!==undefined;){await p.evaluate(t=>window.seek(t),f/30);await p.screenshot({path:`${dir}/${String(f).padStart(5,"0")}.jpg`,type:"jpeg",quality:full?96:85})}const bad=await p.evaluate(()=>window.bad);if(bad)console.log("missing",[...new Set(bad)].slice(0,4))}));await b.close()})()
