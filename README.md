@@ -5,6 +5,14 @@
 **Live app:** https://web-production-9a768d3a.up.railway.app
 **AP inbox (live):** `northwind.ap.demo@gmail.com` — email it an invoice and it is processed automatically.
 
+> **Note:** the live app and inbox may not be working right now, as the hosting service and API keys may have expired. The video below shows the app in action, and you can still [run it locally](#run-it-locally) with your own API key.
+
+## Watch the explainer (2:09)
+
+[![Watch the AP Desk explainer video](explainer-video/poster.jpg)](explainer-video/AP-Desk-explainer.mp4)
+
+**[▶ Watch the video](explainer-video/AP-Desk-explainer.mp4)** · [Subtitles (.srt)](explainer-video/AP-Desk-explainer.srt). If GitHub doesn't play it in the browser, use the download button on that page. It was filmed on the app's built-in demo data.
+
 An accounts-payable clerk gets invoices by email, upload or on paper. AP Desk reads each one, checks it against the procurement system (vendors, POs, goods receipts, past invoices) and recommends what to do with it. Every step is visible, and every decision comes with the evidence behind it. **A human always makes the final call.**
 
 ---
@@ -142,5 +150,6 @@ backend/app/        pipeline.py (9 stages + decision) · extract.py (LLM reading
 backend/samples/    invoice renderer + the demo set and expected results
 backend/scripts/    regress.py (checks every sample) · spike_extract.py (model reading test)
 frontend/src/       screens (Queue, Invoice, Dashboard, Settings, Scan) · api client · design system
+explainer-video/    the explainer video, its subtitles and source
 docs/               problem space, features, UI and build plan, API contract, design notes, video script
 ```

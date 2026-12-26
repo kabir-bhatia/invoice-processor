@@ -20,4 +20,5 @@ backend/samples/spike/
 .claude/
 video_edit/
 *.mp4
+!explainer-video/AP-Desk-explainer.mp4
 *.m4a

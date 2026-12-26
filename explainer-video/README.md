@@ -1,6 +1,6 @@
 # AP Desk explainer video
 
-Source for the 2:09 explainer (1920x1080, 30 fps). The rendered video is not in git (`*.mp4` is ignored).
+The 2:09 explainer (1920x1080, 30 fps) is [`AP-Desk-explainer.mp4`](AP-Desk-explainer.mp4). Everything else here is its source.
 
 | File | What it does |
 |---|---|
